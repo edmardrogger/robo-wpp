@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Variáveis de Ambiente (SEGURANÇA!)
+.env
+
+# WhatsApp Web Session & Cache
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Banco de Dados Local
+*.db
+banco.db
